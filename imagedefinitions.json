@@ -1,0 +1,6 @@
+[
+  {
+    "name": "actividad4-container",
+    "imageUri": "nginx:latest"
+  }
+]
